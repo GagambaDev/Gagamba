@@ -12,7 +12,6 @@ export default function About() {
     <div>
       <MissionStatement/>
       <MeetTheTeam/>
-      <MediaGallery/>
     </div>
   );
 }
